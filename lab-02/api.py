@@ -1,4 +1,8 @@
-from flask import Flask, request, jsonify
+﻿from flask import Flask, request, jsonify
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ex01'))
 from cipher.caesar import CaesarCipher
 from cipher.vigenere import VigenereCipher
 from cipher.railfence import RailFenceCipher
